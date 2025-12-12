@@ -1,0 +1,43 @@
+[INFO] 2025-11-22 21:48:45 - smart_planner - ==================================================
+[INFO] 2025-11-22 21:48:45 - smart_planner - ==================================================
+[ERROR] 2025-11-22 21:49:15 - smart_planner - Failed to connect to MongoDB: mongo:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6922139d2d9f3d4e3cfb07d7, topology_type: Unknown, servers: [<ServerDescription ('mongo', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongo:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+[INFO] 2025-11-22 21:53:59 - smart_planner - ==================================================
+[INFO] 2025-11-22 21:53:59 - smart_planner - ==================================================
+[INFO] 2025-11-22 21:53:59 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-22 21:54:00 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-22 21:54:00 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-22 21:54:00 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-22 21:54:00 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-22 21:54:00 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-22 21:54:00 - smart_planner - Failed to fetch weather: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Lviv&appid=ff03babe2622b0c7f1154d0b262c8940&units=metric
+[WARNING] 2025-11-22 21:54:00 - smart_planner - Failed to fetch weather data
+[INFO] 2025-11-22 21:54:11 - smart_planner - Retrieved 0 historical plans for user: default_user
+[INFO] 2025-11-22 21:54:21 - smart_planner - Manual weather update requested for Lviv
+[INFO] 2025-11-22 21:54:21 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-22 21:54:22 - smart_planner - Failed to fetch weather: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Lviv&appid=ff03babe2622b0c7f1154d0b262c8940&units=metric
+[WARNING] 2025-11-22 21:54:22 - smart_planner - Failed to fetch weather data
+[INFO] 2025-11-22 21:54:23 - smart_planner - Retrieved 0 historical plans for user: default_user
+[INFO] 2025-11-22 21:56:28 - smart_planner - Manual weather update requested for Lviv
+[INFO] 2025-11-22 21:56:28 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-22 21:56:29 - smart_planner - Weather fetched: Snow, -0.33°C in Lviv
+[INFO] 2025-11-22 21:56:29 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-22 21:56:29 - smart_planner - DayPlanner received weather update: Snow, -0.33°C
+[INFO] 2025-11-22 21:56:29 - smart_planner - Strategy set to: SnowyWeatherStrategy
+[INFO] 2025-11-22 21:56:29 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-22 21:56:30 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 21:56:30 - smart_planner - Retrieved 1 historical plans for user: default_user
+[INFO] 2025-11-22 21:59:11 - smart_planner - Retrieved 1 historical plans for user: default_user
+[INFO] 2025-11-22 21:59:11 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 22:04:11 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 22:04:11 - smart_planner - Retrieved 1 historical plans for user: default_user
+[INFO] 2025-11-22 22:04:29 - smart_planner - Manual weather update requested for Lviv
+[INFO] 2025-11-22 22:04:29 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-22 22:04:30 - smart_planner - Weather fetched: Snow, -0.33°C in Lviv
+[INFO] 2025-11-22 22:04:30 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-22 22:04:30 - smart_planner - DayPlanner received weather update: Snow, -0.33°C
+[INFO] 2025-11-22 22:04:31 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 22:04:31 - smart_planner - Retrieved 1 historical plans for user: default_user
+[INFO] 2025-11-22 22:05:15 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 22:05:15 - smart_planner - Retrieved 1 historical plans for user: default_user
+[INFO] 2025-11-22 22:05:17 - smart_planner - Retrieved current plan for user: default_user
+[INFO] 2025-11-22 22:05:17 - smart_planner - Retrieved 1 historical plans for user: default_user

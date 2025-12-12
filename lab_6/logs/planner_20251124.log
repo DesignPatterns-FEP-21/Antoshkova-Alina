@@ -1,0 +1,49 @@
+[INFO] 2025-11-24 13:53:51 - smart_planner - ==================================================
+[INFO] 2025-11-24 13:53:51 - smart_planner - ==================================================
+[INFO] 2025-11-24 13:53:51 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-24 13:53:51 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-24 13:53:51 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-24 13:53:51 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-24 13:53:51 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-24 13:53:51 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-24 13:53:52 - smart_planner - Weather fetched: Clouds, 0.81°C in Lviv
+[INFO] 2025-11-24 13:53:52 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-24 13:53:52 - smart_planner - DayPlanner received weather update: Clouds, 0.81°C
+[INFO] 2025-11-24 13:53:52 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-24 13:53:52 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-24 13:56:40 - smart_planner - Shutting down Smart Day Planner
+[INFO] 2025-11-24 13:56:40 - smart_planner - Scheduler stopped
+[INFO] 2025-11-24 13:56:40 - smart_planner - Disconnected from MongoDB
+[INFO] 2025-11-24 13:56:40 - smart_planner - Application stopped
+[INFO] 2025-11-24 13:56:43 - smart_planner - ==================================================
+[INFO] 2025-11-24 13:56:43 - smart_planner - ==================================================
+[INFO] 2025-11-24 13:56:43 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-24 13:56:43 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-24 13:56:43 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-24 13:56:43 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-24 13:56:43 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-24 13:56:43 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-24 13:56:44 - smart_planner - Weather fetched: Clouds, 0.81°C in Lviv
+[INFO] 2025-11-24 13:56:44 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-24 13:56:44 - smart_planner - DayPlanner received weather update: Clouds, 0.81°C
+[INFO] 2025-11-24 13:56:44 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-24 13:56:44 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-24 13:56:44 - smart_planner -  Application started successfully
+[INFO] 2025-11-24 14:01:41 - smart_planner - Shutting down Smart Day Planner
+[INFO] 2025-11-24 14:01:41 - smart_planner - Scheduler stopped
+[INFO] 2025-11-24 14:01:41 - smart_planner - Disconnected from MongoDB
+[INFO] 2025-11-24 14:01:41 - smart_planner - Application stopped
+[INFO] 2025-11-24 14:01:44 - smart_planner - ==================================================
+[INFO] 2025-11-24 14:01:44 - smart_planner - ==================================================
+[INFO] 2025-11-24 14:01:44 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-24 14:01:44 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-24 14:01:44 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-24 14:01:44 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-24 14:01:44 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-24 14:01:44 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-24 14:01:45 - smart_planner - Weather fetched: Clouds, 0.81°C in Lviv
+[INFO] 2025-11-24 14:01:45 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-24 14:01:45 - smart_planner - DayPlanner received weather update: Clouds, 0.81°C
+[INFO] 2025-11-24 14:01:45 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-24 14:01:45 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-24 14:01:45 - smart_planner -  Application started successfully

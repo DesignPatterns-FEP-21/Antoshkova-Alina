@@ -1,0 +1,53 @@
+{
+    "ports": {
+        "1": {
+            "containers": [
+                {
+                    "id": 103,
+                    "weight": 4000,
+                    "type": "liquid"
+                },
+                {
+                    "id": 104,
+                    "weight": 5000,
+                    "type": "refrigerated"
+                }
+            ],
+            "ships": []
+        },
+        "2": {
+            "containers": [
+                {
+                    "id": 102,
+                    "weight": 3500,
+                    "type": "heavy"
+                }
+            ],
+            "ships": [
+                201
+            ]
+        }
+    },
+    "ships": {
+        "201": {
+            "fuel": 129006.83710016593,
+            "current_port": 2,
+            "containers": [
+                {
+                    "id": 101,
+                    "weight": 2000,
+                    "type": "basic",
+                    "consumption": 5000.0
+                }
+            ],
+            "capacity": {
+                "total_weight": 20000,
+                "max_all": 10,
+                "max_heavy": 5,
+                "max_refrigerated": 2,
+                "max_liquid": 2,
+                "current_weight": 2000
+            }
+        }
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "ports": [
+        {
+            "id": 1,
+            "latitude": 46.48,
+            "longitude": 30.74
+        },
+        {
+            "id": 2,
+            "latitude": 46.49,
+            "longitude": 30.75
+        }
+    ],
+    "containers": [
+        {
+            "id": 101,
+            "weight": 2000,
+            "type": "basic"
+        },
+        {
+            "id": 102,
+            "weight": 3500,
+            "type": "heavy"
+        },
+        {
+            "id": 103,
+            "weight": 4000,
+            "type": "liquid"
+        },
+        {
+            "id": 104,
+            "weight": 5000,
+            "type": "refrigerated"
+        }
+    ],
+    "ships": [
+        {
+            "id": 201,
+            "fuel": 100000,
+            "port": 1,
+            "fuel_consumption": 50,
+            "capacity": {
+                "total_weight": 20000,
+                "max_all": 10,
+                "max_heavy": 5,
+                "max_refrigerated": 2,
+                "max_liquid": 2
+            }
+        }
+    ],
+    "actions": [
+        {
+            "action": "load",
+            "ship": 201,
+            "container": 101
+        },
+        {
+            "action": "load",
+            "ship": 201,
+            "container": 102
+        },
+        {
+            "action": "sail",
+            "ship": 201,
+            "destination": 2
+        },
+        {
+            "action": "unload",
+            "ship": 201,
+            "container": 102
+        },
+        {
+            "action": "refuel",
+            "ship": 201,
+            "amount": 50000
+        }
+    ]
+}

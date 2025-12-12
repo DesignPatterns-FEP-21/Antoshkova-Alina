@@ -1,0 +1,152 @@
+@startuml Drone Mission Control System
+
+' Design Patterns Overview
+
+package "Factory Pattern" {
+    class MissionFactory {
+        +create_from_dict(config)
+        -_create_environment()
+        -_create_platform()
+        -_create_strategy()
+        -_create_mission()
+    }
+}
+
+package "Template Method Pattern" {
+    abstract class DroneMission {
+        +execute_mission()
+        #load_config()
+        #setup_event_subscriptions()
+        #analyze_environment()
+        #preflight_check()
+        #navigate_to_area()
+        {abstract} #perform_payload_action()
+        #react_to_environment()
+        {abstract} #collect_and_store_data()
+        #return_to_base()
+        #postprocess_results()
+    }
+    
+    class SeaExplorationMission
+    class AgricultureMission
+    class DefectsDetectionMission
+    class CriminalSearchMission
+    class MedicalDeliveryMission
+    
+    DroneMission <|-- SeaExplorationMission
+    DroneMission <|-- AgricultureMission
+    DroneMission <|-- DefectsDetectionMission
+    DroneMission <|-- CriminalSearchMission
+    DroneMission <|-- MedicalDeliveryMission
+}
+
+package "Bridge Pattern" {
+    class DroneController {
+        -implementor
+        +goto(coord)
+        +adjust_course(vector)
+        +set_swarm()
+        +set_single()
+    }
+    
+    abstract class MovementImplementor {
+        {abstract} +takeoff()
+        {abstract} +land()
+        {abstract} +move_to(coord)
+        {abstract} +adjust_course(vector)
+        {abstract} +hold_position()
+    }
+    
+    class AirPlatform
+    class SeaPlatform
+    class SurfacePlatform
+    
+    DroneController o-- MovementImplementor
+    MovementImplementor <|-- AirPlatform
+    MovementImplementor <|-- SeaPlatform
+    MovementImplementor <|-- SurfacePlatform
+}
+
+package "Strategy Pattern" {
+    abstract class ReactionStrategy {
+        {abstract} +react(mission, reading)
+    }
+    
+    class WindReaction
+    class WaveReaction
+    class CrackReaction
+    
+    ReactionStrategy <|-- WindReaction
+    ReactionStrategy <|-- WaveReaction
+    ReactionStrategy <|-- CrackReaction
+}
+
+package "Observer Pattern" {
+    class EventBus {
+        -subscribers[]
+        +subscribe(callback)
+        +publish(event)
+    }
+    
+    class EnvironmentEvent {
+        +event_type
+        +severity
+        +data
+        +timestamp
+    }
+    
+    abstract class Environment {
+        #event_bus
+        {abstract} +sample()
+        +subscribe(callback)
+        +start()
+    }
+    
+    class AirEnvironment
+    class SeaEnvironment
+    class SurfaceEnvironment
+    
+    EventBus o-- EnvironmentEvent
+    Environment o-- EventBus
+    Environment <|-- AirEnvironment
+    Environment <|-- SeaEnvironment
+    Environment <|-- SurfaceEnvironment
+}
+
+package "Chain of Responsibility" {
+    abstract class FailSafeHandler {
+        -next_handler
+        +set_next(handler)
+        +handle(mission, issue)
+        {abstract} +can_handle(issue)
+        {abstract} +process(mission, issue)
+    }
+    
+    class ReRouteHandler
+    class AdjustAltitudeHandler
+    class SwarmReassignHandler
+    class EmergencyLandHandler
+    
+    FailSafeHandler <|-- ReRouteHandler
+    FailSafeHandler <|-- AdjustAltitudeHandler
+    FailSafeHandler <|-- SwarmReassignHandler
+    FailSafeHandler <|-- EmergencyLandHandler
+    
+    ReRouteHandler --> AdjustAltitudeHandler
+    AdjustAltitudeHandler --> SwarmReassignHandler
+    SwarmReassignHandler --> EmergencyLandHandler
+}
+
+' Relationships between patterns
+MissionFactory ..> DroneMission : creates
+MissionFactory ..> DroneController : creates
+MissionFactory ..> Environment : creates
+MissionFactory ..> ReactionStrategy : creates
+MissionFactory ..> FailSafeHandler : creates
+
+DroneMission o-- DroneController
+DroneMission o-- Environment
+DroneMission o-- ReactionStrategy
+DroneMission o-- FailSafeHandler
+
+@enduml

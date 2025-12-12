@@ -1,0 +1,520 @@
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather changed from Clear to Rain
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 10:38:18 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 10:38:18 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 10:38:18 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 10:38:18 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 10:38:18 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 10:38:18 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 10:38:18 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 10:38:18 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 10:38:18 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 10:38:18 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 10:38:18 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 10:38:18 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 10:38:18 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:21:07 - smart_planner - ==================================================
+[INFO] 2025-11-29 11:21:07 - smart_planner - ==================================================
+[INFO] 2025-11-29 11:21:07 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-29 11:21:07 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-29 11:21:07 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:21:07 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:21:07 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-29 11:21:07 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-29 11:21:08 - smart_planner - Weather fetched: Clouds, 3.88°C in Lviv
+[INFO] 2025-11-29 11:21:08 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:21:08 - smart_planner - DayPlanner received weather update: Clouds, 3.88°C
+[INFO] 2025-11-29 11:21:08 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 11:21:08 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:21:08 - smart_planner -  Application started successfully
+[ERROR] 2025-11-29 11:24:37 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[ERROR] 2025-11-29 11:24:37 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:37 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:37 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:37 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 11:24:38 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 11:24:38 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:38 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 11:24:38 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:38 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:38 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:24:38 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:24:38 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:24:38 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 11:24:38 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 11:24:38 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:24:38 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:24:38 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:24:38 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 11:24:38 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 11:24:38 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:24:38 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:24:38 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:24:38 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:11 - smart_planner - Shutting down Smart Day Planner
+[INFO] 2025-11-29 11:26:11 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 11:26:11 - smart_planner - Disconnected from MongoDB
+[INFO] 2025-11-29 11:26:11 - smart_planner - Application stopped
+[INFO] 2025-11-29 11:26:13 - smart_planner - ==================================================
+[INFO] 2025-11-29 11:26:13 - smart_planner - ==================================================
+[INFO] 2025-11-29 11:26:13 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-29 11:26:13 - smart_planner - Observer attached: DayPlanner
+[INFO] 2025-11-29 11:26:13 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:26:13 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:26:13 - smart_planner - Performing initial weather check for Lviv
+[INFO] 2025-11-29 11:26:13 - smart_planner - Checking weather for Lviv
+[INFO] 2025-11-29 11:26:14 - smart_planner - Weather fetched: Clouds, 3.88°C in Lviv
+[INFO] 2025-11-29 11:26:14 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:14 - smart_planner - DayPlanner received weather update: Clouds, 3.88°C
+[INFO] 2025-11-29 11:26:14 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 11:26:14 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:14 - smart_planner -  Application started successfully
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save preferences: invalid literal for int() with base 10: 'C:\\Program Files\\MongoDB\\Server\\8'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 11:26:19 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:26:19 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:26:19 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 11:26:19 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 11:26:19 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 11:26:19 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:26:19 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 11:26:19 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 11:26:19 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 11:26:19 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:26:19 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 11:26:19 - smart_planner - Failed to save weather history: 'NoneType' object has no attribute 'weather_history'
+[INFO] 2025-11-29 11:26:19 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 11:30:56 - smart_planner - Shutting down Smart Day Planner
+[INFO] 2025-11-29 11:30:56 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 11:30:56 - smart_planner - Disconnected from MongoDB
+[INFO] 2025-11-29 11:30:56 - smart_planner - Application stopped
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:20:53 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:20:53 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:20:53 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 12:20:53 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 12:20:53 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:20:53 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:20:53 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:20:53 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 12:20:53 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:20:53 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:20:53 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:20:53 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:20:53 - smart_planner - Notifying 1 observers about weather update
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:24:50 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:24:50 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:24:50 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 12:24:50 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 12:24:50 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:24:50 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:24:50 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:24:50 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 12:24:50 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:24:50 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:24:50 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:24:50 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:24:50 - smart_planner - Notifying 1 observers about weather update
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to get latest plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to get latest plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to get preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to get preferences: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save plan: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to get plans history: MongoDB client is not connected.
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: CloudyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - DayPlanner received weather update: Rain, 12.5°C
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: RainyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - DayPlanner received weather update: Clear, 22.5°C
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Strategy set to: SunnyWeatherStrategy
+[INFO] 2025-11-29 12:28:02 - smart_planner - Plan generated with 5 activities for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:28:02 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:28:02 - smart_planner - Scheduler stopped
+[WARNING] 2025-11-29 12:28:02 - smart_planner - Weather station not set, scheduler may not work properly
+[INFO] 2025-11-29 12:28:02 - smart_planner - Scheduler started - checking weather every 1800 seconds
+[INFO] 2025-11-29 12:28:02 - smart_planner - Scheduler stopped
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:28:02 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather check city updated to: Kyiv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather station set for scheduler
+[INFO] 2025-11-29 12:28:02 - smart_planner - Triggering immediate weather check
+[INFO] 2025-11-29 12:28:02 - smart_planner - [SCHEDULED TASK] Checking weather for Lviv
+[INFO] 2025-11-29 12:28:02 - smart_planner - Weather fetched: Clear, 22.5°C in Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to fetch weather: API Error
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Invalid weather data format: 'weather'
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to fetch weather: Timeout
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer detached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 2 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Observer attached: Mock
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 12:28:02 - smart_planner - Checking weather for Lviv
+[ERROR] 2025-11-29 12:28:02 - smart_planner - Failed to save weather history: MongoDB client is not connected.
+[INFO] 2025-11-29 12:28:02 - smart_planner - Notifying 1 observers about weather update
+[INFO] 2025-11-29 20:46:21 - smart_planner - ==================================================
+[INFO] 2025-11-29 20:46:21 - smart_planner - ==================================================
+[INFO] 2025-11-29 20:46:21 - smart_planner - Connected to MongoDB: day_planner
+[INFO] 2025-11-29 20:46:21 - smart_planner - Weather station set for scheduler
